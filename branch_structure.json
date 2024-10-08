@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feature/user-attribute-sync",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feature/user-attribute-sync": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feature/user-attribute-sync",
+    "origin"
+  ]
+}
